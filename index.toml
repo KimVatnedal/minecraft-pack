@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "README.md"
-hash = "1d0fefd3aea48de5c987db377b2e4544564f1e037a1050a15c07503b70593ad3"
-
-[[files]]
 file = "mods/additional-structures.pw.toml"
 hash = "d767c61d00ba219d12202b4a54db7140bce610d5325a5c7573a131d33d381190"
 metafile = true
