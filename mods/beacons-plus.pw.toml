@@ -1,0 +1,13 @@
+name = "Beacons Plus"
+filename = "BeaconPlusV2-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xUD4qfYa/versions/dqRquA8x/BeaconPlusV2-1.0.3.jar"
+hash-format = "sha512"
+hash = "a11735caab2ce23d7f700ebb1dc883c820d48ba2b04e19640f3418cb58b48d323bcc41910bfa1a15fbf5fc9c1e2d66411c63251a779d1adbad440aa4380d5f75"
+
+[update]
+[update.modrinth]
+mod-id = "xUD4qfYa"
+version = "dqRquA8x"

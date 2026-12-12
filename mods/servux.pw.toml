@@ -1,0 +1,13 @@
+name = "Servux"
+filename = "servux-fabric-1.21.11-0.9.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/zQhsx8KF/versions/nBJDns88/servux-fabric-1.21.11-0.9.0.jar"
+hash-format = "sha512"
+hash = "5d2059495c31ad890a4afd3fc93f7fa9741e2b71524c5c6ce806d306375169ca793efa152e9dd16045be930fd94eb22aa8da0e5675a5e68f41a41ca2bb70109c"
+
+[update]
+[update.modrinth]
+mod-id = "zQhsx8KF"
+version = "nBJDns88"

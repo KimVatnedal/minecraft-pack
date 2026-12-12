@@ -1,0 +1,13 @@
+name = "Family Fabric Pack"
+author = "kim"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c446c6d26b86310befe9d65e240dc2214277acfe0d1642485c8707c03cc81c91"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.11"
