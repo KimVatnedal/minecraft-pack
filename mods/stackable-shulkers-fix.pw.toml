@@ -1,0 +1,13 @@
+name = "Stackable Shulkers Fix"
+filename = "shulkerfix-1.7.7+1.21.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qr7VQIiR/versions/NXnbArFr/shulkerfix-1.7.7%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "d9c8f70e1c4c1bb47eb866b4b6cc1818d02326f98a9e8b954b3763f367817e48fba5c5c0055d37c1961c9ee1df6d7a645061156fafc91224998f98fed0b51b11"
+
+[update]
+[update.modrinth]
+mod-id = "qr7VQIiR"
+version = "NXnbArFr"
