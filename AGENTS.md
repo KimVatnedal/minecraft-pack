@@ -26,7 +26,7 @@ packwiz refresh
 test "$(grep -c '^\[\[files\]\]' index.toml)" -eq "$(ls -1 mods/*.pw.toml | wc -l)"
 ! grep -E 'README|AGENTS|CLAUDE|REVIEW|scripts' index.toml
 bash -n scripts/start-packwiz.sh
-! rg -n -g '!AGENTS.md' -E '\b(10|192\.168)\.[0-9]{1,3}\.[0-9]{1,3}\b|\.(home\.arpa|ts\.net)\b|\b(pacc|papp)_[A-Za-z0-9]+' .
+! rg -n -g '!AGENTS.md' -e '\b(10\.[0-9]{1,3}|192\.168)\.[0-9]{1,3}\.[0-9]{1,3}\b|\.(home\.arpa|ts\.net)\b|\b(pacc|papp)_[A-Za-z0-9]+' .
 ```
 
 For any mod add/remove/update PR:
