@@ -1,13 +1,13 @@
 name = "Better Copper Golem"
-filename = "bettercoppergolem-[FABRIC]-1.1.0-1.21.11.jar"
+filename = "bettercoppergolem-FABRIC-2.8.2-1.21.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/FD3rofvj/versions/JNtnnNxG/bettercoppergolem-%5BFABRIC%5D-1.1.0-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/FD3rofvj/versions/malluUGD/bettercoppergolem-FABRIC-2.8.2-1.21.11.jar"
 hash-format = "sha512"
-hash = "26d72ddc91b4fab94e4aed4dd40fe8ce6765abd73483711949f5e4fa0953602366b3967764f72b348282c0cb39d5b0d141a67822e5903a327c344d6d533730be"
+hash = "5474b404abac923ac5ffeae84e23002ecc2b1c3dd4829776f7302a7864ec4cc79fbdc1c8de22367eb8b624ba75cc508ee87be15e1d921736760aa61b1ad842f6"
 
 [update]
 [update.modrinth]
 mod-id = "FD3rofvj"
-version = "JNtnnNxG"
+version = "malluUGD"

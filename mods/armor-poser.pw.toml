@@ -1,13 +1,13 @@
 name = "Armor Poser"
-filename = "ArmorPoser-fabric-1.21.11-13.0.0.jar"
+filename = "ArmorPoser-fabric-1.21.11-13.3.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PFwYNrHb/versions/skhzVp4y/ArmorPoser-fabric-1.21.11-13.0.0.jar"
+url = "https://cdn.modrinth.com/data/PFwYNrHb/versions/j3CKWClI/ArmorPoser-fabric-1.21.11-13.3.2.jar"
 hash-format = "sha512"
-hash = "e44f391528f16e3074b9f1220dd479d6ee5a52f4baf1c9c0e077a0178a86cb3f90fe2a6a01a75c14eeb8a98c045cda6240fa06e5875b7ae055b7d0ee66bf15ea"
+hash = "465b55418865dc6631e7ad933e0e413e3e833364f436d94a8527742639ade2f5c530ae50199a7f2d3a4ab2fc53a83359723193ef00243d52f376ed36c68156af"
 
 [update]
 [update.modrinth]
 mod-id = "PFwYNrHb"
-version = "skhzVp4y"
+version = "j3CKWClI"

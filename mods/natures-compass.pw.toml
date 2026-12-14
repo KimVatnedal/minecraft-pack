@@ -1,13 +1,13 @@
 name = "Nature's Compass"
-filename = "NaturesCompass-1.21.11-2.2.9-fabric.jar"
+filename = "NaturesCompass-1.21.11-2.5.0-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fPetb5Kh/versions/qbScvfRR/NaturesCompass-1.21.11-2.2.9-fabric.jar"
+url = "https://cdn.modrinth.com/data/fPetb5Kh/versions/7w8oJxSS/NaturesCompass-1.21.11-2.5.0-fabric.jar"
 hash-format = "sha512"
-hash = "5c07848db5d707e69b67f9fc569d86e1e9144f24ece0a6de1b43d6ce39257beb70ba66964e5b3e099c5a043f95d44772df94edc9c5731c2e7a4e586bbb1b2867"
+hash = "2cbf53044dcc0564da8098bbbc96e3c0dd49781f020a629642fe5345e1b2b2718ab61ba0bd50f631bae4b13081ee767a2fed29667f7793b44ba2eeed56799cb8"
 
 [update]
 [update.modrinth]
 mod-id = "fPetb5Kh"
-version = "qbScvfRR"
+version = "7w8oJxSS"

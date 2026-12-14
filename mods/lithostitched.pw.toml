@@ -1,13 +1,13 @@
 name = "Lithostitched"
-filename = "lithostitched-1.5.6-fabric-1.21.11.jar"
+filename = "lithostitched-1.7.2-fabric-21.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XaDC71GB/versions/5XPoyN41/lithostitched-1.5.6-fabric-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/XaDC71GB/versions/pLbQKCOo/lithostitched-1.7.2-fabric-21.11.jar"
 hash-format = "sha512"
-hash = "a9ba3ff38e5166ce1e3a511286894a30c48a798916f1f8e53b67c4d40ad9785f023a400598e63297edf378f188d40fef3cbcb4fbfc7d6e00bfc1f0a69819a516"
+hash = "77e432cf8932f5a9e6caee5ed4e18d80e0782e5eb9852a0e14c3e2337f5f84ecc579277ac8b7cdbbeaf03ac2fd2b17b68e951a05355c7973df4fd9176774679f"
 
 [update]
 [update.modrinth]
 mod-id = "XaDC71GB"
-version = "5XPoyN41"
+version = "pLbQKCOo"
