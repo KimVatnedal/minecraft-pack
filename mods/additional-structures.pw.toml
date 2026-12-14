@@ -1,6 +1,6 @@
 name = "Additional Structures"
 filename = "AdditionalStructures-1.21-(v.5.2.0-FABRIC)-dev.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/TWsbC6jW/versions/ieaPytK8/AdditionalStructures-1.21-%28v.5.2.0-FABRIC%29-dev.jar"

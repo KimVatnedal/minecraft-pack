@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/additional-structures.pw.toml"
-hash = "d767c61d00ba219d12202b4a54db7140bce610d5325a5c7573a131d33d381190"
+hash = "1acdeda01f4109d8f5029d05afd4d9b83d20a0ecf0b46dea93ad792e18275ddd"
 metafile = true
 
 [[files]]
@@ -12,17 +12,17 @@ metafile = true
 
 [[files]]
 file = "mods/audioplayer.pw.toml"
-hash = "e2cd1604968d4c9aa0b30f16bfed3f0197d9c95caeacecfe22db16a4e0b4b2ae"
+hash = "e683c87377732a9ad7365dce6cbc72eadad07fbd898e23320a9e96cc8a4effa1"
 metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "3c4d4c97d1a3cb0c9818a8e95f56f551a6f0dfdc86ac3a9955ffceb47d1fe2fe"
+hash = "8239e157127e07c15d971aa9b325534c7c932eb10c74d3e4a68b88846334b069"
 metafile = true
 
 [[files]]
 file = "mods/beacons-plus.pw.toml"
-hash = "ae9edecee24500526cd0e115a1f0ffe6b331f67c4367371ffcd265fc65fb079b"
+hash = "d0cf7224518018e8f6a4ad73d223da319319d71c78f6299015db88884c1b5af1"
 metafile = true
 
 [[files]]
@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "91c67950b3beef76f9bdafd66a6f52ee2f66b7c942e124fd5c408cff02e8f4ae"
+hash = "b5e102c394b34587fb8aae78ef0959b04b790d191955d0ad321e8a8086a743e2"
 metafile = true
 
 [[files]]
@@ -47,12 +47,12 @@ metafile = true
 
 [[files]]
 file = "mods/chat-mod.pw.toml"
-hash = "1c488f444c018fae798d2d2bdb037cf4dbdf9744d6e8b8739433af9bd0cfa18b"
+hash = "a6a0bbee545ff3e63c8e99d92ef93568cfedce81cb60fe4d68a149fdee9fa00f"
 metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "eaa52d6ff1bcb539956d50626085d9185eca346fabcf6b3c176c53192b9958ec"
+hash = "44632c5726b473b683614443083391a29951fc6de734043c8d5ddf1ab5d2764f"
 metafile = true
 
 [[files]]
@@ -67,32 +67,32 @@ metafile = true
 
 [[files]]
 file = "mods/cristel-lib.pw.toml"
-hash = "b9013346c21f8bbab3e04d6577b9f086a54e1d863f9247abb543c63d3970ffee"
+hash = "9a3ba64133f5bc59a54f6359dbdfa48c3d15c7ee7e0e57410be8c43679757772"
 metafile = true
 
 [[files]]
 file = "mods/ct-overhaul-village.pw.toml"
-hash = "bf52cc45d7bc80a09dd65f354631f04162effeef67de8f510f41690e0fd8a776"
+hash = "b6008fb724839be07d61bc4ca3144443e719e397c2e4e3657dd9c975875f8b5f"
 metafile = true
 
 [[files]]
 file = "mods/decubed-dungeons.pw.toml"
-hash = "a84eb9a8571fed2e4110ac99ebcfedd613f60e8b6cb6336e0391be8711d84e68"
+hash = "1685b9dd645e1be60751379f573086141c006056cc61caf60eebaa7fd4654bf7"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
-hash = "8be1928de42bd2fc1a20a6735d36358145d8b1304649679854d9cb2021010e8d"
+hash = "d728f3a189ad11207869c19402aa71dff4124ddd7f291d2b7aa727a343d3d061"
 metafile = true
 
 [[files]]
 file = "mods/easy-leads.pw.toml"
-hash = "30b8875b1fa466053396a801ed9ce40dbf3b4f8efedc3e6aadc1969b8de8fead"
+hash = "6fb59b74957496f87483b4a7b5c0c8903be698115e264e03f02155b1c407219a"
 metafile = true
 
 [[files]]
 file = "mods/enhanced-groups.pw.toml"
-hash = "15f1281e40c9470f3546ad1487e5ef81ec95c41b1639d6270b36b8b123539f7a"
+hash = "851bdec86dfb93da316183806fc3923ede651116b5de765678d5e5f5d03d7d2d"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/fallingtree.pw.toml"
-hash = "a2ce5d9240b5fdad251561213c2dd44943e8b75232a1b9ded1b02140ed994c78"
+hash = "d4dee30c095c5622a84c9b71e828b9a3962ac4f783a06c19aa7c4c73e43c4382"
 metafile = true
 
 [[files]]
@@ -127,17 +127,17 @@ metafile = true
 
 [[files]]
 file = "mods/improved-village-placement.pw.toml"
-hash = "d4643e7fd8fd1227500f19e6011b33b10ef09a543adccd790345f91f3d3fcff8"
+hash = "b4917d33f42660f3b77863324c8b331296212f8620f208cbf91f237fc11c25e0"
 metafile = true
 
 [[files]]
 file = "mods/inhabitor.pw.toml"
-hash = "9e6c5ab3888946d92e3982f3a7fbfa7a1727e30ab7fe4e2e3e8ec8c6cfa1e2c0"
+hash = "1cfaa6e8cb1df4636baecef3841f5039af20127393c08df8ae6ff6db0dc6b1a8"
 metafile = true
 
 [[files]]
 file = "mods/krypton.pw.toml"
-hash = "8f6e0157b42ba668c0ba9aa7eff94b3b91a8f58bcd357e574d70a7b160d4337c"
+hash = "2fb4ce2695c9f6da2087a5e350f2e85ea419de153e18bc20bf38f0b540c7caba"
 metafile = true
 
 [[files]]
@@ -147,22 +147,22 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "bbe909e10769a737282de658c904e59f024380cc3a4294927e1acae7f9d3b018"
+hash = "57fb1ac1da006185c0f509d3c4b5a3e0ebba2f3e572559a19a0984f6f23457f6"
 metafile = true
 
 [[files]]
 file = "mods/mns-moogs-nether-structures.pw.toml"
-hash = "b4d19ab49eb859813e0785cd9ce4bc1536c90ca20931645789c8397db93a98fd"
+hash = "34b51f44c7e0e38d5b99a8d517e3ed0929bb399fdd9bfae482d5a5740f36b95e"
 metafile = true
 
 [[files]]
 file = "mods/moogs-structure-lib.pw.toml"
-hash = "316eb3674bc4848b2581e39422efbae7bf7b3fa7b67baa49ae18ddcd7b63a301"
+hash = "421c692ed1c3cd658593295ead3241fae1ba06cbe8bd52d9e9576cae9d8ed7a6"
 metafile = true
 
 [[files]]
 file = "mods/moogs-voyager-structures.pw.toml"
-hash = "5a25dcfd9397f40ce4daab3d15e328f20d915f58c18b7c5a5303257672315306"
+hash = "300e989753d633b7966cde25e608fbdb073b16e86be34915156fe6f22829733c"
 metafile = true
 
 [[files]]
@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/netherportalfix.pw.toml"
-hash = "a6f6ce53fae24a32a2035ba448812ada4c7aaaee49fd0d4bb2b4b892390aef7f"
+hash = "93e5023b9b45c297a69ee769941b4c6a7f65eeb3f2baa569ad52f3d5aa8de398"
 metafile = true
 
 [[files]]
@@ -182,7 +182,7 @@ metafile = true
 
 [[files]]
 file = "mods/noisiumforked.pw.toml"
-hash = "ccaaca24a788630e62da4b377928f3edc9f77894058c53c2188bc93322250c66"
+hash = "e2690ce7e51e74527ead933b1aef4566c84d2a4d0d482edd9e329c8a2a06963b"
 metafile = true
 
 [[files]]
@@ -197,17 +197,17 @@ metafile = true
 
 [[files]]
 file = "mods/omnicut-better-wood-stone-cutter.pw.toml"
-hash = "3254dbf252deba17e7048b19f5bd4beab2941c47300be89646f0c790ab4cfb31"
+hash = "fd29b157aa8d8bd10e8dcefb1c773acc84f81d52ad57d811bfb9e0329c93cda3"
 metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "720bb2b33170f46ae5cbde5ee0d00284c592eb1fdeb8ae2de19d02d26f5f03a6"
+hash = "e6dd338a0fbca9d82b945a9d28fb1c107d6802036f82bfe3a5dafb9799659431"
 metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "c8797508817203139598e45c3249c08bef98d913082d3adb7ce07a6c55e8bdb5"
+hash = "16a351dac4db6e5b8035f56090710a227d33482797ef5bcc09a367099304be74"
 metafile = true
 
 [[files]]
@@ -222,12 +222,12 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "fc9e8b3b78f2b454d260f7cefa26834a352e146cdcfd44a6637544df335087a1"
+hash = "b208eb7f627fcb010bcc49ba385cf59e7073203e24438fa3a9d2d566aae354c5"
 metafile = true
 
 [[files]]
 file = "mods/stackable-shulkers-fix.pw.toml"
-hash = "4ef50a6f97c39569ac536d089a11e065eb68c6dceca8e06b4832baacb7defae9"
+hash = "b1781c18e91a499585ad722e1af8ce7fb3132560c075bd22c42c1cae5495da63"
 metafile = true
 
 [[files]]
@@ -242,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/tectonic.pw.toml"
-hash = "f19a743dcab0927ec66da55e57993563fc539c3b50733104152da71c18f8abf4"
+hash = "24e8533a02aff25ab64cb4f261182d06097e32f22d7ee26fd29efabee2df532f"
 metafile = true
 
 [[files]]
@@ -252,7 +252,7 @@ metafile = true
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
-hash = "24579ae69d41bc43b9e93cb3bfd1e2caaa05ad7436f7ffbaed15637a5c292e2d"
+hash = "6d5f8044aac7c7408d6932718a2543095a5bee498099953cc64546e096ce30f3"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/trek.pw.toml"
-hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
+hash = "bbf8ddd14891c7797895b4adecde0ba32f008b80df8fc3b163307bce4ddf4115"
 metafile = true
 
 [[files]]
@@ -272,10 +272,10 @@ metafile = true
 
 [[files]]
 file = "mods/worldedit.pw.toml"
-hash = "f662d6e7fba9ef5663eec98c4c9a4c4cbc8b51890b8868cec0b5f2435af17293"
+hash = "96af760f1cfeb1371b8be2989d63186e632372db6da09ed587b36f454721eeb8"
 metafile = true
 
 [[files]]
 file = "mods/wwoo.pw.toml"
-hash = "e68974aa821769371812a712729882690d84860c1d76e7854c7840036f8c3f51"
+hash = "3ef5f5fd12697a43033bb56a6cfd1680b943be1d9fcf52eec8a49b8cc202f115"
 metafile = true

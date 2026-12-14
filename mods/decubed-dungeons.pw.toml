@@ -1,6 +1,6 @@
 name = "DeCubed Dungeons (Formerly Dungeons+)"
 filename = "dungeons+-1.11.1.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/nHORcEHd/versions/QPE90ql7/dungeons%2B-1.11.1.jar"

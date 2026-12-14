@@ -1,6 +1,6 @@
 name = "Simple Voice Chat Enhanced Groups"
 filename = "enhancedgroups-fabric-1.21.11-1.7.1.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/1LE7mid6/versions/TZsIDYOE/enhancedgroups-fabric-1.21.11-1.7.1.jar"

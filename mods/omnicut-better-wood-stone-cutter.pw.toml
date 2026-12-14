@@ -1,6 +1,6 @@
 name = "OmniCut: Better Wood, Copper, and Stone Cutter"
 filename = "omnicut-better-wood-stone-cutter-1.121.0.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/MpEvPjRi/versions/7roDSjEv/omnicut-better-wood-stone-cutter-1.121.0.jar"
