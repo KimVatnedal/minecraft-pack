@@ -1,13 +1,13 @@
 name = "Easy Leads"
-filename = "smartleads-1.0.0.jar"
+filename = "easy-leads-1.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Xs5qsr6J/versions/tMwTAtlE/smartleads-1.0.0.jar"
+url = "https://cdn.modrinth.com/data/Xs5qsr6J/versions/XK3kPsJT/easy-leads-1.1.2.jar"
 hash-format = "sha512"
-hash = "eed272cb52a510435164e6dcdba0a2482ab2726045b81506268222b20008cf37fd388e814de03404c963ce7a5d1efdcc0ac6cd6293c39840689032db87e39e52"
+hash = "6e7c101c55ad6b884a0b82328fb92da0ea1eed6f92d1af1b0038eefa4cdf4f8ae61d9c297d4d6bcf67c0e0085384e74ac97dff66e668cf971a992c6bec729840"
 
 [update]
 [update.modrinth]
 mod-id = "Xs5qsr6J"
-version = "tMwTAtlE"
+version = "XK3kPsJT"

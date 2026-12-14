@@ -1,13 +1,13 @@
 name = "FallingTree"
-filename = "FallingTree-1.21.11-1.21.11.2.jar"
+filename = "FallingTree-1.21.11-1.21.11.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Fb4jn8m6/versions/s7RpQ7ah/FallingTree-1.21.11-1.21.11.2.jar"
+url = "https://cdn.modrinth.com/data/Fb4jn8m6/versions/Hnj3s9Ez/FallingTree-1.21.11-1.21.11.3.jar"
 hash-format = "sha512"
-hash = "4414f5850297c1b31ab1150d71d7dde44e2132fdaef4b286df8785be9f975e98c45317bba7a22fb1612f287dfebe875b7b69444a151a64cb64dd38c4f7b433f9"
+hash = "56b8b86846e65f9e070ee08af1baf0b8871ea5eb233a43961d0f937a6147f039eed44794a6b3661b4748e4da037e40aa48b903936960585b626bc9f5e9e308d9"
 
 [update]
 [update.modrinth]
 mod-id = "Fb4jn8m6"
-version = "s7RpQ7ah"
+version = "Hnj3s9Ez"

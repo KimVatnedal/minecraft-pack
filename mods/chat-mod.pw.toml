@@ -1,13 +1,13 @@
 name = "Chat Mod"
-filename = "ChatMod-2.0.1.jar"
+filename = "ChatMod-2.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UeyZY1Lc/versions/RDaZWPsc/ChatMod-2.0.1.jar"
+url = "https://cdn.modrinth.com/data/UeyZY1Lc/versions/CsQsGxvE/ChatMod-2.0.3.jar"
 hash-format = "sha512"
-hash = "f13ece73f3944bb97d7cc64c9cc96f306d656a79e5ae7043cbaa13483066514a02e976c76fe2c7d718e8ac6a7a8a9c29f0c665ad4f5b002bbe4ed0c9951c2b89"
+hash = "7e6a13043bc95616375ee184f7306474bbb1c272f4a4a3401e432fb4033bac557b7b32f1adcdc7897c97af329a6e33bc4c937602822d099eb8ef64d2f92bf567"
 
 [update]
 [update.modrinth]
 mod-id = "UeyZY1Lc"
-version = "RDaZWPsc"
+version = "CsQsGxvE"

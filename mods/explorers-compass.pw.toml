@@ -1,13 +1,13 @@
 name = "Explorer's Compass"
-filename = "ExplorersCompass-1.21.11-2.2.7-fabric.jar"
+filename = "ExplorersCompass-1.21.11-2.5.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/RV1qfVQ8/versions/UEWzTWDE/ExplorersCompass-1.21.11-2.2.7-fabric.jar"
+url = "https://cdn.modrinth.com/data/RV1qfVQ8/versions/aS4au8gn/ExplorersCompass-1.21.11-2.5.1-fabric.jar"
 hash-format = "sha512"
-hash = "8a06a50a10b2d79faf73a83389a6af6f2dd4c3bf2848eef4626363b15a130525d89d4be4e593b934f836ea20119b7f1d539a915cd6c090281ab963848456bfa9"
+hash = "86771761605af0841f3277a4150847552266be1ffeb95544b4ae7d0137d864ba6cc8e8e74ea23c4b930e5c2bdfa0c73702ea3b1b7f67f3c5391864cf18d1e664"
 
 [update]
 [update.modrinth]
 mod-id = "RV1qfVQ8"
-version = "UEWzTWDE"
+version = "aS4au8gn"
