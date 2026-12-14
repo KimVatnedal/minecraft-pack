@@ -4,7 +4,7 @@ These are the standing rules for any agent working in this repository, whatever 
 
 ## What the repo is
 
-Packwiz modpack for the family's Fabric Minecraft server (currently Minecraft `1.21.11`, Fabric Loader `0.20.1`). Both the preview box and prod pull `pack.toml` over anonymous LAN HTTP on every start (`max-LN-C154 A`). Every mod change lands as a pull request proved on the preview server before merge to `main`.
+Packwiz modpack for the family's Fabric Minecraft server (currently Minecraft `1.21.11`, Fabric Loader `0.20.1`). Both the preview box and prod pull `pack.toml` over anonymous LAN HTTP on every start (`max-LN-C154 A`). Remote players pull `pack.toml` from the public GitHub mirror of `main` (`https://raw.githubusercontent.com/KimVatnedal/minecraft-pack/main/pack.toml`, `max-LN-C168 A`). Every mod change lands as a pull request proved on the preview server before merge to `main`.
 
 ## Repository layout
 
@@ -12,8 +12,10 @@ Packwiz modpack for the family's Fabric Minecraft server (currently Minecraft `1
 - `index.toml`: packwiz file index; must list ONLY the mod metadata files under `mods/` (never docs or helper scripts).
 - `mods/*.pw.toml`: one Modrinth (or pinned URL) metadata file per mod, carrying `filename`, `side` (`server`, `client`, or `both`), download URL, and SHA-512 hash.
 - `scripts/start-packwiz.sh`: Pelican server startup wrapper (`set -euo pipefail`, logs to `logs/packwiz-last.log`, calls `exec "$@"` only if sync exits 0).
+- `scripts/setup-client.sh`: Linux/macOS client setup script — downloads and SHA-256 verifies pinned packwiz jars, runs initial `-s client` sync, and prints exact Modrinth App / Prism Launcher Pre-launch hook commands.
+- `scripts/setup-client.ps1`: Windows PowerShell (5.1+ and 7+) equivalent of `scripts/setup-client.sh`.
 - `.packwizignore`: excludes repo docs and `scripts/` so `packwiz-installer` never copies them into Minecraft server or client directories.
-- `README.md`: pinned `packwiz-installer-bootstrap.jar` (v0.0.3) and `packwiz-installer.jar` (v0.5.14) SHA-256 checksums and startup usage.
+- `README.md`: player setup guide (Modrinth App and Prism Launcher), pinned `packwiz-installer-bootstrap.jar` (v0.0.3) and `packwiz-installer.jar` (v0.5.14) SHA-256 checksums, and server startup usage.
 
 Panel-managed server files (`server.properties`, `ops.json`, `whitelist.json`, worlds, and preview-only MCPFabric) stay outside this repo.
 
@@ -25,7 +27,7 @@ Run all checks locally and push only when they pass:
 packwiz refresh
 test "$(grep -c '^\[\[files\]\]' index.toml)" -eq "$(ls -1 mods/*.pw.toml | wc -l)"
 ! grep -E 'README|AGENTS|CLAUDE|REVIEW|scripts' index.toml
-bash -n scripts/start-packwiz.sh
+bash -n scripts/start-packwiz.sh scripts/setup-client.sh
 ! rg -n -g '!AGENTS.md' -e '\b(10\.[0-9]{1,3}|192\.168)\.[0-9]{1,3}\.[0-9]{1,3}\b|\.(home\.arpa|ts\.net)\b|\b(pacc|papp)_[A-Za-z0-9]+' .
 ```
 
@@ -36,8 +38,9 @@ For any mod add/remove/update PR:
 
 ## Mod side rules
 
-- `side = "server"` is installed on servers (`-s server`) and skipped on player clients. Use it for mods that declare `"environment": "server"` in `fabric.mod.json` (currently `servux`, `view-distance-fix`).
-- `side = "both"` is installed on both servers and clients. Check `fabric.mod.json` `depends` before switching a mod from `both` to `server` (for example, `biomeswevegone` requires `ohthetreesyoullgrow` on the client even though Modrinth lists `client_side = unsupported`).
+- `side = "server"` (35 mods) is installed on servers (`-s server`) and skipped on player clients (`-s client`). Use it for server-only mods (`"environment": "server"` in `fabric.mod.json` or pure server-side worldgen/utility/performance mods that clients do not need).
+- `side = "both"` (21 mods) is installed on both servers and clients, with every client dependency satisfied. Check `fabric.mod.json` `depends` before switching a mod from `both` to `server` (for example, `biomeswevegone` requires `ohthetreesyoullgrow` on the client even though Modrinth lists `client_side = unsupported`).
+- `side = "client"` is currently unused (`0` mods); players add personal client-only mods directly to their launcher instance.
 
 ## Server bootstrap rule
 
@@ -45,7 +48,7 @@ Pelican's `ptero-eggs/yolks` Java entrypoint parses `STARTUP` via `eval echo "$(
 
 ## Privacy and security
 
-This repository is public (readable without login) on the LAN Forgejo instance. Never commit secrets, API keys, tokens, player data, personal identifiers, internal IP addresses, or internal hostnames anywhere in files, commits, or PR descriptions.
+This repository is public (readable without login) on the LAN Forgejo instance and `main` is mirrored publicly to GitHub (`KimVatnedal/minecraft-pack`, `max-LN-C168 A`). Never commit secrets, API keys, tokens, player data, personal identifiers, internal IP addresses, internal hostnames, or local home paths anywhere in files, commits, or PR descriptions.
 
 ## Commits and PRs
 

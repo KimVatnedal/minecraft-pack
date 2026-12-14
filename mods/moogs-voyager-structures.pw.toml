@@ -1,6 +1,6 @@
 name = "MVS - Moog's Voyager Structures"
 filename = "MoogsVoyagerStructures-universal-1.21-5.2.1.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/OQAgZMH1/versions/HR51fyq3/MoogsVoyagerStructures-universal-1.21-5.2.1.jar"
