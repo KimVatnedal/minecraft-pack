@@ -105,9 +105,9 @@ fi
 INSTANCE_DIR="$(cd "$INSTANCE_DIR" && pwd)"
 
 case "$PACK_URL" in
-  https://*|http://*) ;;
+  https://[!/?#]*|http://[!/?#]*) ;;
   *)
-    echo "[setup-client] error: --pack-url must start with https:// or http:// (got: $PACK_URL)" >&2
+    echo "[setup-client] error: --pack-url must be an https:// or http:// URL with a hostname (got: $PACK_URL)" >&2
     exit 2
     ;;
 esac
@@ -324,9 +324,9 @@ ensure_verified_jar "$INSTALLER_JAR" "$INSTALLER_URL" "$INSTALLER_SHA256"
 if [ "$SKIP_SYNC" -eq 0 ]; then
   echo "[setup-client] running initial client mod sync in ${INSTANCE_DIR}..."
   (
-    cd "$INSTANCE_DIR"
-    "$JAVA_BIN" -jar "$BOOTSTRAP_JAR" -g --bootstrap-no-update -s client "$PACK_URL"
-  )
+    cd "$INSTANCE_DIR" &&
+      "$JAVA_BIN" -jar "$BOOTSTRAP_JAR" -g --bootstrap-no-update -s client "$PACK_URL"
+  ) || exit "$?"
   echo "[setup-client] initial sync complete."
 else
   echo "[setup-client] skipping initial sync (--skip-sync)."

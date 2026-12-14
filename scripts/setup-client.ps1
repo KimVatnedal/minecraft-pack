@@ -61,8 +61,8 @@ $InstallerJar = 'packwiz-installer.jar'
 $InstallerUrl = 'https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar'
 $InstallerSha256 = 'c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598'
 
-if ($PackUrl -notmatch '^https?://') {
-    throw "PackUrl must start with https:// or http:// (got: $PackUrl)"
+if ($PackUrl -notmatch '^https?://[^/\s?#]+') {
+    throw "PackUrl must be an https:// or http:// URL with a hostname (got: $PackUrl)"
 }
 if ($PackUrl -match '\s') {
     throw 'PackUrl must not contain whitespace.'
